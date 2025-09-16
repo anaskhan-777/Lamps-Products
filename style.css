@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    background-color: #CCC482;
+}
+
+.main{
+    height: 870px;
+    width: 1450px;
+   background: linear-gradient(90deg,rgba(248, 247, 241, 1) 0%, rgba(228, 250, 229, 1) 100%);
+    position: absolute;
+    left: 30px;
+    top: 40px;
+}
+
+    nav{
+    height: 65px;
+    width: 1450px;
+    background-color: transparent;
+    display: flex;
+    
+}
+
+
+.ul1{
+    width: 25%;
+    font-size: 18px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    letter-spacing: -1.5px;
+}
+
+.ul2{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-weight: 600;
+
+ }
+
+.ul3{
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+select{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-color: transparent;
+   position: absolute;
+   right: 230px;
+   background-color: #E4FAE5 ;
+   font-size: 15px;
+   font-weight: 600;
+}
+
+.circle{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+    position: absolute;
+    left: 63%;
+    top: 12%;
+    border-radius: 50%;
+
+}
+
+.lamp1{
+  position: absolute;
+  left: 58%;
+  top: 0%;
+  z-index: 2;
+
+}
+.collect{
+   font-size: 65px;
+   position: absolute;
+   left: 9%;
+   top: 13%;
+   letter-spacing: -1.5px;
+}
+
+.light{
+       font-size: 65px;
+   position: absolute;
+   left: 24%;
+   top: 21.3%;
+   color: #7248E7;
+}
+
+p{
+   position: absolute;
+   left: 9.3%;
+   top: 32%;
+   font-size: 17px;
+   color: gray;
+}
+
+button{
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    position: absolute;
+    left: 9.3%;
+    top: 40%;
+    border: none;
+    background-color: #EF5C47;
+    color: white;
+    font-size: 15px;
+
+}
+
+.play{
+    height: 90px;
+    position: absolute;
+    left: 20.5%;
+    top: 38.8%;
+}
+
+.plus1{
+    position: absolute;
+    left: 9.5%;
+    top: 49%;
+    font-size: 35px;
+    font-weight: 550;
+    color: #7350D6;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.plus2{
+    position: absolute;
+    left: 19%;
+    top: 49%;
+    font-size: 35px;
+    font-weight: 550;
+    color: #EF4482;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.plus3{
+    position: absolute;
+    left: 29%;
+    top: 49%;
+    font-size: 35px;
+    font-weight: 550;
+    color: #4A96E7;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.letter1{
+      position: absolute;
+    left: 9.5%;
+    top: 55%;
+    font-size: 16.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+    font-weight: 500;
+
+}
+.letter2{
+      position: absolute;
+    left: 19%;
+    top: 55%;
+    font-size: 16.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+    font-weight: 500;
+
+}
+.letter3{
+      position: absolute;
+    left: 29%;
+    top: 55%;
+    font-size: 16.5px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+    font-weight: 500;
+
+}
+
+.footer{
+    width: 1200px;
+    height: 270px;
+    background-color: #132E3E;
+    position: absolute;
+    left: 8%;
+    top: 66%;
+    border-radius: 30px;
+
+    input{
+        height: 50px;
+        width: 260px;
+     position: absolute;
+     left: 25%;
+     top: 60%; 
+     padding-left: 25px;
+     font-size: 16px;
+     background-color:#FFC5BD;
+     border-radius: 8px 0px 0px 8px;
+     border: none;
+    }
+
+    .find{
+        height: 50px;
+        width: 100px;
+        background-color: #EF5C47;
+         position: absolute;
+     left: 46.7%;
+     top: 60%; 
+     border-radius: 0px 8px 8px 0px;
+
+    h5{
+        color: white;
+        letter-spacing: 1px;
+        font-size: 18px;
+        margin-left: 30px;
+        margin-top: 14px;
+        font-weight: 500;
+    }
+    }
+   
+
+    .lamp2{
+        position: absolute;
+        top: -40px;
+    }
+
+    .try{
+        color:white;
+        font-size: 35px;
+        position: absolute;
+        left: 25%;
+        top: 16%;  
+    }
+    
+
+    .peoplepro{
+         display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+
+        .people{
+        width: 50px;
+        height: 50px;
+        background-color: white;
+        border-radius: 50%;
+        position: relative;
+        left: 32%;
+        top: 80px;
+        z-index: 2;
+        }
+         .people2{
+        width: 50px;
+        height: 50px;
+        background-color: rgb(249, 248, 248);
+        border-radius: 50%;
+        position: relative;
+        left: 30%;
+        top: 80px;
+        }
+         .people3{
+        width: 50px;
+        height: 50px;
+        background-color: white;
+        border-radius: 50%;
+        position: relative;
+        left: 28%;
+        top: 80px;
+        }
+         .people4{
+        width: 50px;
+        height: 50px;
+        background-color: #EF5C47;
+        border-radius: 50%;
+        position: relative;
+        left: 26%;
+        top: 80px;
+
+        h6{
+            color: white;
+            margin-left: 14px;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+        }
+
+        .rev{
+            height: 43px;
+            border-radius: 50%;
+            margin-top: 3.5px;
+            margin-left: 3px;
+        }
+
+      
+
+    }
+      .revv{
+            color: white;
+            margin-left: 63.9%;
+            margin-top: 52px;
+        }
+}
